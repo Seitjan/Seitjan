@@ -4,7 +4,7 @@
 -->
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=29&pause=1000&color=87CEEB&center=true&vCenter=true&width=435&lines=Hi+there%2C+I'm+Seitzhan+👋" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=29&pause=1000&color=87CEEB&center=true&vCenter=true&width=435&lines=Hi+there%2C+I'm+Seitjan+👋" alt="Typing SVG" />
 </div>
 
 ###
